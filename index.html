@@ -8,13 +8,17 @@
     <title>Книга</title>
 
     <script>
+        const pdfUrl = "/qr-photo/wiuehfgiwbfgiw.pdf?v=2";
+
         window.location.replace(
-            "./pdfjs/web/viewer.html?file=../../wiuehfgiwbfgiw.pdf#zoom=page-width"
+            "./pdfjs/web/viewer.html?file=" +
+            encodeURIComponent(pdfUrl) +
+            "#zoom=page-width"
         );
     </script>
 </head>
 <body>
-    <a href="./pdfjs/web/viewer.html?file=../../wiuehfgiwbfgiw.pdf">
+    <a href="./pdfjs/web/viewer.html?file=%2Fqr-photo%2Fwiuehfgiwbfgiw.pdf%3Fv%3D2#zoom=page-width">
         Открыть книгу
     </a>
 </body>
